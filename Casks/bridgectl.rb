@@ -3,7 +3,7 @@ cask "bridgectl" do
   name "bridgectl"
   desc "gRPC daemon and SDK that manages AI agent subprocess lifecycles over a PTY transport"
   homepage "https://github.com/orchael/bridgectl"
-  version "1.11.2"
+  version "1.12.1"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "bridgectl" do
   on_macos do
     on_intel do
       url "https://github.com/orchael/bridgectl/releases/download/v#{version}/bridgectl_#{version}_darwin_amd64.tar.gz"
-      sha256 "c1c23a6ccf2056770166d1fe1c950ce3864485ac98529ed9f229ae73d854195c"
+      sha256 "572f03552df891217de3dcc5fc6062a4a92577f417f94d1e5c2cb277ef882ed6"
     end
     on_arm do
       url "https://github.com/orchael/bridgectl/releases/download/v#{version}/bridgectl_#{version}_darwin_arm64.tar.gz"
-      sha256 "3b7d9d55c598e457d296b613c68d25facc3613172056f6fcb2205d92a4ad69e7"
+      sha256 "2aad23ab539f2192b1be05a5076458cc9319d1e2bc366df6bc8a8c53c2b755c5"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/orchael/bridgectl/releases/download/v#{version}/bridgectl_#{version}_linux_amd64.tar.gz"
-      sha256 "ce4ec42b088541e810a80ccfb11ee620c6bdc99441d485ca6635a978fe29cbcc"
+      sha256 "c683d3c57d61d7153a2f7976629619a44a94c29551a84f0e903e86be78478af2"
     end
     on_arm do
       url "https://github.com/orchael/bridgectl/releases/download/v#{version}/bridgectl_#{version}_linux_arm64.tar.gz"
-      sha256 "5856c5806dbdfe0604b4dc7022d303d6c055cec04d235fce5728a2d63f0d4a2b"
+      sha256 "26ed3e4c0695230dfb1aa6db46a1a7024b540fbf1502a4baaf2df9f439a9c854"
     end
   end
 
